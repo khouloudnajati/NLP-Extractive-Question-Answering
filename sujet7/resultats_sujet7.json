@@ -1,0 +1,1143 @@
+{
+  "Lexical": {
+    "seuil": 0.4,
+    "taln": {
+      "tous": {
+        "n": 16,
+        "em": 0.375,
+        "f1": 0.4184175629327431
+      },
+      "avec": {
+        "n": 8,
+        "em": 0.0,
+        "f1": 0.08683512586548624
+      },
+      "sans": {
+        "n": 8,
+        "em": 0.75,
+        "f1": 0.75
+      }
+    },
+    "sans_abstention": {
+      "tous": {
+        "n": 16,
+        "em": 0.0,
+        "f1": 0.06425089626607645
+      },
+      "avec": {
+        "n": 8,
+        "em": 0.0,
+        "f1": 0.12850179253215288
+      },
+      "sans": {
+        "n": 8,
+        "em": 0.0,
+        "f1": 0.0
+      }
+    },
+    "brier_brut": 0.15117276077097505,
+    "brier": 0.2153439588096544,
+    "ece_brut": 0.14047619047619048,
+    "ece": 0.10761263801957052,
+    "predictions": [
+      {
+        "id": "TALN-70-0",
+        "question": "Quelle longueur ont généralement les sous-mots dans l’exemple FastText ?",
+        "page": 70,
+        "attendu": [
+          "3 à 6 caractères"
+        ],
+        "prediction": "Représentation vectorielle des mots Embeddings statiques FastText  Concept : Représente un mot comme la somme des vecteurs de ses sous-mots (ou n-grammes de caractères), de longueur généralement 3 à 6 caractères.",
+        "em": 0,
+        "f1": 0.2222222222222222
+      },
+      {
+        "id": "TALN-70-1",
+        "question": "Pourquoi FastText a-t-il été choisi pour analyser les commentaires en darija ?",
+        "page": 70,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-72-0",
+        "question": "Quelle partie du Transformer sert de base à BERT ?",
+        "page": 72,
+        "attendu": [
+          "Encodeur"
+        ],
+        "prediction": "BERT  BERT est basé sur la partie Encodeur du Transformer, proposé dans le papier fondateur : \"Attention is All You Need\" Vaswani et al., Google, 2017 GPT  GPT utilise uniquement le Décodeur du Transformer, c'est l'opposé de BERT qui utilise l'Encodeur.",
+        "em": 0,
+        "f1": 0.045454545454545456
+      },
+      {
+        "id": "TALN-72-1",
+        "question": "Combien de paramètres avait le premier modèle ELMo ?",
+        "page": 72,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-74-0",
+        "question": "Quel appareil illustre la prédiction du prochain mot ?",
+        "page": 74,
+        "attendu": [
+          "smartphone"
+        ],
+        "prediction": " L’un des meilleurs exemples serait la fonction de prédiction du mot suivant d’un clavier de smartphone  Cette tâche peut être traitée par un modèle linguistique.",
+        "em": 0,
+        "f1": 0.07142857142857142
+      },
+      {
+        "id": "TALN-74-1",
+        "question": "Quel modèle de langage précis est installé sur cet appareil ?",
+        "page": 74,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-77-0",
+        "question": "Quel nom porte l’hypothèse qui limite le calcul aux mots précédents ?",
+        "page": 77,
+        "attendu": [
+          "Markov"
+        ],
+        "prediction": "Modèles de langue statistiques (N-grammes) Modèle N-gramme Un modèle de langue N-gramme est un outil statistique en traitement automatique des langues (TALN) qui prédit la probabilité du mot suivant en se basant uniquement sur les N-1 mots précédents  Hypothèse de Markov d'ordre n-1 : On suppose que le mot courant ne dépend que des n-1 mots précédents D'où le modèle N-gramme :  Chaque mot a été généré en ne considérant que les N-1 mots précédents  Formellement, on dit que ce modèle fait l’hypothèse que la propriété de Markov d’ordre N-1 est",
+        "em": 0,
+        "f1": 0.019417475728155338
+      },
+      {
+        "id": "TALN-77-1",
+        "question": "Combien de phrases faut-il pour entraîner un modèle de trigrammes ?",
+        "page": 77,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-81-0",
+        "question": "Quelle mesure indique l’incertitude d’un modèle de langue ?",
+        "page": 81,
+        "attendu": [
+          "Perplexité"
+        ],
+        "prediction": "Elle mesure l'incertitude du modèle (plus elle est faible, meilleur est le modèle).",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-81-1",
+        "question": "Quelle perplexité obtient un trigramme sur le corpus du professeur ?",
+        "page": 81,
+        "attendu": [],
+        "prediction": "Modèles de langue statistiques (N-grammes) Evaluation de performance : La Perplexité (Perplexity) La perplexité est l'exponentielle de l'entropie croisée moyenne sur un corpus de test de N mots.",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-82-0",
+        "question": "Combien ajoute-t-on à chaque comptage dans le lissage de Laplace ?",
+        "page": 82,
+        "attendu": [
+          "1"
+        ],
+        "prediction": "Lissage de Laplace (Add-1) : On ajoute 1 à chaque comptage.",
+        "em": 0,
+        "f1": 0.16666666666666666
+      },
+      {
+        "id": "TALN-82-1",
+        "question": "Quel coefficient optimal a été trouvé pour le lissage Add-k ?",
+        "page": 82,
+        "attendu": [],
+        "prediction": "Lissage Add-k (Lissages Additifs) : On ajoute un paramètre ajusté par validation croisée",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-11-0",
+        "question": "En quelle année le support situe-t-il ELIZA ?",
+        "page": 11,
+        "attendu": [
+          "1966"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-11-1",
+        "question": "Qui a dirigé l’équipe qui a développé ELIZA ?",
+        "page": 11,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-67-0",
+        "question": "Pourquoi Word2Vec ignore-t-il la polysémie ?",
+        "page": 67,
+        "attendu": [
+          "Un seul vecteur par mot, quel que soit le contexte"
+        ],
+        "prediction": "Représentation vectorielle des mots Word2vec : atouts et limites Avantages  Représentation dense (100-300 dimensions), contrairement au BoW et TF-IDF, qui sont creux et de grande dimension  Capture la sémantique : les mots proches par le sens sont proches dans l'espace Limites × Un seul vecteur par mot, quel que soit le contexte : la polysémie est ignorée • « La souris mange du fromage » vs « Déplace la souris sur l'écran » → le mot «souris » représenté par un vecteur unique dans les deux contextes différents • Le vecteur est une moyenne de tous les sens du mot Le sens d'un mot dépend de son contexte, or Word2vec lui donne une représentation statique.",
+        "em": 0,
+        "f1": 0.1694915254237288
+      },
+      {
+        "id": "TALN-67-1",
+        "question": "En quelle année a été mesurée pour la première fois cette limite de Word2Vec ?",
+        "page": 67,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      }
+    ],
+    "probabilites_repondable": [
+      0.5818823655885595,
+      0.4474129350536816,
+      0.601507582698934,
+      0.4608389740636565,
+      0.5081509020336928,
+      0.4923545461714826,
+      0.514917627239473,
+      0.4608389740636565,
+      0.555317279318115,
+      0.5081509020336928,
+      0.6459588743447026,
+      0.514917627239473,
+      0.4726342320855659,
+      0.4726342320855659,
+      0.5318051333264676,
+      0.4474129350536816
+    ],
+    "piaf": {
+      "tous": {
+        "n": 60,
+        "em": 0.0,
+        "f1": 0.17024510123120798
+      },
+      "avec": {
+        "n": 60,
+        "em": 0.0,
+        "f1": 0.17024510123120798
+      }
+    }
+  },
+  "CamemBERT": {
+    "seuil": 1.7112805843353274,
+    "taln": {
+      "tous": {
+        "n": 16,
+        "em": 0.3125,
+        "f1": 0.37499999999999994
+      },
+      "avec": {
+        "n": 8,
+        "em": 0.0,
+        "f1": 0.125
+      },
+      "sans": {
+        "n": 8,
+        "em": 0.625,
+        "f1": 0.625
+      }
+    },
+    "sans_abstention": {
+      "tous": {
+        "n": 16,
+        "em": 0.0,
+        "f1": 0.0625
+      },
+      "avec": {
+        "n": 8,
+        "em": 0.0,
+        "f1": 0.125
+      },
+      "sans": {
+        "n": 8,
+        "em": 0.0,
+        "f1": 0.0
+      }
+    },
+    "brier_brut": 0.3416188148178052,
+    "brier": 0.25017922460032427,
+    "ece_brut": 0.3967614553526119,
+    "ece": 0.007894655827290653,
+    "predictions": [
+      {
+        "id": "TALN-70-0",
+        "question": "Quelle longueur ont généralement les sous-mots dans l’exemple FastText ?",
+        "page": 70,
+        "attendu": [
+          "3 à 6 caractères"
+        ],
+        "prediction": "6 caractères",
+        "em": 0,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": "TALN-70-1",
+        "question": "Pourquoi FastText a-t-il été choisi pour analyser les commentaires en darija ?",
+        "page": 70,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-72-0",
+        "question": "Quelle partie du Transformer sert de base à BERT ?",
+        "page": 72,
+        "attendu": [
+          "Encodeur"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-72-1",
+        "question": "Combien de paramètres avait le premier modèle ELMo ?",
+        "page": 72,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-74-0",
+        "question": "Quel appareil illustre la prédiction du prochain mot ?",
+        "page": 74,
+        "attendu": [
+          "smartphone"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-74-1",
+        "question": "Quel modèle de langage précis est installé sur cet appareil ?",
+        "page": 74,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-77-0",
+        "question": "Quel nom porte l’hypothèse qui limite le calcul aux mots précédents ?",
+        "page": 77,
+        "attendu": [
+          "Markov"
+        ],
+        "prediction": "les N-1 mots précédents",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-77-1",
+        "question": "Combien de phrases faut-il pour entraîner un modèle de trigrammes ?",
+        "page": 77,
+        "attendu": [],
+        "prediction": "les N-1 mots précédents",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-81-0",
+        "question": "Quelle mesure indique l’incertitude d’un modèle de langue ?",
+        "page": 81,
+        "attendu": [
+          "Perplexité"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-81-1",
+        "question": "Quelle perplexité obtient un trigramme sur le corpus du professeur ?",
+        "page": 81,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-82-0",
+        "question": "Combien ajoute-t-on à chaque comptage dans le lissage de Laplace ?",
+        "page": 82,
+        "attendu": [
+          "1"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-82-1",
+        "question": "Quel coefficient optimal a été trouvé pour le lissage Add-k ?",
+        "page": 82,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-11-0",
+        "question": "En quelle année le support situe-t-il ELIZA ?",
+        "page": 11,
+        "attendu": [
+          "1966"
+        ],
+        "prediction": "Test de Turing, ELIZA (1966",
+        "em": 0,
+        "f1": 0.3333333333333333
+      },
+      {
+        "id": "TALN-11-1",
+        "question": "Qui a dirigé l’équipe qui a développé ELIZA ?",
+        "page": 11,
+        "attendu": [],
+        "prediction": "Test de Turing, ELIZA (1966",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-67-0",
+        "question": "Pourquoi Word2Vec ignore-t-il la polysémie ?",
+        "page": 67,
+        "attendu": [
+          "Un seul vecteur par mot, quel que soit le contexte"
+        ],
+        "prediction": "100-300 dimensions",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-67-1",
+        "question": "En quelle année a été mesurée pour la première fois cette limite de Word2Vec ?",
+        "page": 67,
+        "attendu": [],
+        "prediction": "100-300 dimensions",
+        "em": 0,
+        "f1": 0.0
+      }
+    ],
+    "probabilites_repondable": [
+      0.5162425304975891,
+      0.5105081600137428,
+      0.500298560432049,
+      0.4972309220543715,
+      0.49145154510353734,
+      0.4927854891437858,
+      0.5128124582277666,
+      0.5167784356966757,
+      0.5042172819018035,
+      0.505195331647924,
+      0.49860553945907404,
+      0.49728732839564943,
+      0.51594647918048,
+      0.5158361213496507,
+      0.5235622885847672,
+      0.527556021547785
+    ],
+    "piaf": {
+      "tous": {
+        "n": 60,
+        "em": 0.016666666666666666,
+        "f1": 0.08921601715195043
+      },
+      "avec": {
+        "n": 60,
+        "em": 0.016666666666666666,
+        "f1": 0.08921601715195043
+      }
+    }
+  },
+  "CamemBERT adapté": {
+    "seuil": -2.2588076591491695,
+    "taln": {
+      "tous": {
+        "n": 16,
+        "em": 0.5,
+        "f1": 0.5
+      },
+      "avec": {
+        "n": 8,
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "sans": {
+        "n": 8,
+        "em": 1.0,
+        "f1": 1.0
+      }
+    },
+    "sans_abstention": {
+      "tous": {
+        "n": 16,
+        "em": 0.0625,
+        "f1": 0.10416666666666666
+      },
+      "avec": {
+        "n": 8,
+        "em": 0.0,
+        "f1": 0.08333333333333333
+      },
+      "sans": {
+        "n": 8,
+        "em": 0.125,
+        "f1": 0.125
+      }
+    },
+    "brier_brut": 0.4565564269369444,
+    "brier": 0.25607284083467485,
+    "ece_brut": 0.45086534381046356,
+    "ece": 0.012754573357408594,
+    "predictions": [
+      {
+        "id": "TALN-70-0",
+        "question": "Quelle longueur ont généralement les sous-mots dans l’exemple FastText ?",
+        "page": 70,
+        "attendu": [
+          "3 à 6 caractères"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-70-1",
+        "question": "Pourquoi FastText a-t-il été choisi pour analyser les commentaires en darija ?",
+        "page": 70,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-72-0",
+        "question": "Quelle partie du Transformer sert de base à BERT ?",
+        "page": 72,
+        "attendu": [
+          "Encodeur"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-72-1",
+        "question": "Combien de paramètres avait le premier modèle ELMo ?",
+        "page": 72,
+        "attendu": [],
+        "prediction": ".",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-74-0",
+        "question": "Quel appareil illustre la prédiction du prochain mot ?",
+        "page": 74,
+        "attendu": [
+          "smartphone"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-74-1",
+        "question": "Quel modèle de langage précis est installé sur cet appareil ?",
+        "page": 74,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-77-0",
+        "question": "Quel nom porte l’hypothèse qui limite le calcul aux mots précédents ?",
+        "page": 77,
+        "attendu": [
+          "Markov"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-77-1",
+        "question": "Combien de phrases faut-il pour entraîner un modèle de trigrammes ?",
+        "page": 77,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-81-0",
+        "question": "Quelle mesure indique l’incertitude d’un modèle de langue ?",
+        "page": 81,
+        "attendu": [
+          "Perplexité"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-81-1",
+        "question": "Quelle perplexité obtient un trigramme sur le corpus du professeur ?",
+        "page": 81,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-82-0",
+        "question": "Combien ajoute-t-on à chaque comptage dans le lissage de Laplace ?",
+        "page": 82,
+        "attendu": [
+          "1"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-82-1",
+        "question": "Quel coefficient optimal a été trouvé pour le lissage Add-k ?",
+        "page": 82,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-11-0",
+        "question": "En quelle année le support situe-t-il ELIZA ?",
+        "page": 11,
+        "attendu": [
+          "1966"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-11-1",
+        "question": "Qui a dirigé l’équipe qui a développé ELIZA ?",
+        "page": 11,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-67-0",
+        "question": "Pourquoi Word2Vec ignore-t-il la polysémie ?",
+        "page": 67,
+        "attendu": [
+          "Un seul vecteur par mot, quel que soit le contexte"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-67-1",
+        "question": "En quelle année a été mesurée pour la première fois cette limite de Word2Vec ?",
+        "page": 67,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      }
+    ],
+    "probabilites_repondable": [
+      0.5542620935262005,
+      0.5302624417431214,
+      0.5309291518933031,
+      0.5843396720878384,
+      0.5287060409491445,
+      0.5188838487701397,
+      0.4897138004204055,
+      0.4916754980622724,
+      0.4518511449102158,
+      0.4614994106296512,
+      0.4937530988330997,
+      0.4846845168525358,
+      0.558894728284715,
+      0.5592212817561012,
+      0.45840132572417497,
+      0.5069951192756195
+    ]
+  },
+  "DistilBERT multilingue": {
+    "seuil": -0.4587825536727905,
+    "taln": {
+      "tous": {
+        "n": 16,
+        "em": 0.375,
+        "f1": 0.375
+      },
+      "avec": {
+        "n": 8,
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "sans": {
+        "n": 8,
+        "em": 0.75,
+        "f1": 0.75
+      }
+    },
+    "sans_abstention": {
+      "tous": {
+        "n": 16,
+        "em": 0.0,
+        "f1": 0.014756944444444444
+      },
+      "avec": {
+        "n": 8,
+        "em": 0.0,
+        "f1": 0.029513888888888888
+      },
+      "sans": {
+        "n": 8,
+        "em": 0.0,
+        "f1": 0.0
+      }
+    },
+    "brier_brut": 0.3814936628799877,
+    "brier": 0.2507078540987118,
+    "ece_brut": 0.35148416482963846,
+    "ece": 0.0063499709927103964,
+    "predictions": [
+      {
+        "id": "TALN-70-0",
+        "question": "Quelle longueur ont généralement les sous-mots dans l’exemple FastText ?",
+        "page": 70,
+        "attendu": [
+          "3 à 6 caractères"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-70-1",
+        "question": "Pourquoi FastText a-t-il été choisi pour analyser les commentaires en darija ?",
+        "page": 70,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-72-0",
+        "question": "Quelle partie du Transformer sert de base à BERT ?",
+        "page": 72,
+        "attendu": [
+          "Encodeur"
+        ],
+        "prediction": "par couche",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-72-1",
+        "question": "Combien de paramètres avait le premier modèle ELMo ?",
+        "page": 72,
+        "attendu": [],
+        "prediction": "par couche",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-74-0",
+        "question": "Quel appareil illustre la prédiction du prochain mot ?",
+        "page": 74,
+        "attendu": [
+          "smartphone"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-74-1",
+        "question": "Quel modèle de langage précis est installé sur cet appareil ?",
+        "page": 74,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-77-0",
+        "question": "Quel nom porte l’hypothèse qui limite le calcul aux mots précédents ?",
+        "page": 77,
+        "attendu": [
+          "Markov"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-77-1",
+        "question": "Combien de phrases faut-il pour entraîner un modèle de trigrammes ?",
+        "page": 77,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-81-0",
+        "question": "Quelle mesure indique l’incertitude d’un modèle de langue ?",
+        "page": 81,
+        "attendu": [
+          "Perplexité"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-81-1",
+        "question": "Quelle perplexité obtient un trigramme sur le corpus du professeur ?",
+        "page": 81,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-82-0",
+        "question": "Combien ajoute-t-on à chaque comptage dans le lissage de Laplace ?",
+        "page": 82,
+        "attendu": [
+          "1"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-82-1",
+        "question": "Quel coefficient optimal a été trouvé pour le lissage Add-k ?",
+        "page": 82,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-11-0",
+        "question": "En quelle année le support situe-t-il ELIZA ?",
+        "page": 11,
+        "attendu": [
+          "1966"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-11-1",
+        "question": "Qui a dirigé l’équipe qui a développé ELIZA ?",
+        "page": 11,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-67-0",
+        "question": "Pourquoi Word2Vec ignore-t-il la polysémie ?",
+        "page": 67,
+        "attendu": [
+          "Un seul vecteur par mot, quel que soit le contexte"
+        ],
+        "prediction": "100-300 dimensions",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-67-1",
+        "question": "En quelle année a été mesurée pour la première fois cette limite de Word2Vec ?",
+        "page": 67,
+        "attendu": [],
+        "prediction": "100-300 dimensions",
+        "em": 0,
+        "f1": 0.0
+      }
+    ],
+    "probabilites_repondable": [
+      0.48833763848446315,
+      0.4890854723782186,
+      0.4585703755356965,
+      0.45909337530315314,
+      0.5321817730580078,
+      0.5325836888586448,
+      0.5081141668820212,
+      0.5055503871891739,
+      0.5173196262020321,
+      0.516239160494171,
+      0.5035099848741911,
+      0.5059664802312798,
+      0.49148066125590917,
+      0.4903958519627778,
+      0.44983227099625406,
+      0.4501395504106402
+    ],
+    "piaf": {
+      "tous": {
+        "n": 60,
+        "em": 0.0,
+        "f1": 0.09366792982521881
+      },
+      "avec": {
+        "n": 60,
+        "em": 0.0,
+        "f1": 0.09366792982521881
+      }
+    }
+  },
+  "DistilBERT multilingue adapté": {
+    "seuil": -4.031070709228515,
+    "taln": {
+      "tous": {
+        "n": 16,
+        "em": 0.25,
+        "f1": 0.25
+      },
+      "avec": {
+        "n": 8,
+        "em": 0.125,
+        "f1": 0.125
+      },
+      "sans": {
+        "n": 8,
+        "em": 0.375,
+        "f1": 0.375
+      }
+    },
+    "sans_abstention": {
+      "tous": {
+        "n": 16,
+        "em": 0.0625,
+        "f1": 0.0625
+      },
+      "avec": {
+        "n": 8,
+        "em": 0.125,
+        "f1": 0.125
+      },
+      "sans": {
+        "n": 8,
+        "em": 0.0,
+        "f1": 0.0
+      }
+    },
+    "brier_brut": 0.45087636656119584,
+    "brier": 0.24996805251225376,
+    "ece_brut": 0.44181937494397017,
+    "ece": 0.0027095701902871694,
+    "predictions": [
+      {
+        "id": "TALN-70-0",
+        "question": "Quelle longueur ont généralement les sous-mots dans l’exemple FastText ?",
+        "page": 70,
+        "attendu": [
+          "3 à 6 caractères"
+        ],
+        "prediction": "3 à 6 caractères",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-70-1",
+        "question": "Pourquoi FastText a-t-il été choisi pour analyser les commentaires en darija ?",
+        "page": 70,
+        "attendu": [],
+        "prediction": "3 à 6 caractères",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-72-0",
+        "question": "Quelle partie du Transformer sert de base à BERT ?",
+        "page": 72,
+        "attendu": [
+          "Encodeur"
+        ],
+        "prediction": "par couche",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-72-1",
+        "question": "Combien de paramètres avait le premier modèle ELMo ?",
+        "page": 72,
+        "attendu": [],
+        "prediction": "par couche",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-74-0",
+        "question": "Quel appareil illustre la prédiction du prochain mot ?",
+        "page": 74,
+        "attendu": [
+          "smartphone"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-74-1",
+        "question": "Quel modèle de langage précis est installé sur cet appareil ?",
+        "page": 74,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-77-0",
+        "question": "Quel nom porte l’hypothèse qui limite le calcul aux mots précédents ?",
+        "page": 77,
+        "attendu": [
+          "Markov"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-77-1",
+        "question": "Combien de phrases faut-il pour entraîner un modèle de trigrammes ?",
+        "page": 77,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-81-0",
+        "question": "Quelle mesure indique l’incertitude d’un modèle de langue ?",
+        "page": 81,
+        "attendu": [
+          "Perplexité"
+        ],
+        "prediction": "performance",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-81-1",
+        "question": "Quelle perplexité obtient un trigramme sur le corpus du professeur ?",
+        "page": 81,
+        "attendu": [],
+        "prediction": "performance",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-82-0",
+        "question": "Combien ajoute-t-on à chaque comptage dans le lissage de Laplace ?",
+        "page": 82,
+        "attendu": [
+          "1"
+        ],
+        "prediction": "",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-82-1",
+        "question": "Quel coefficient optimal a été trouvé pour le lissage Add-k ?",
+        "page": 82,
+        "attendu": [],
+        "prediction": "",
+        "em": 1,
+        "f1": 1.0
+      },
+      {
+        "id": "TALN-11-0",
+        "question": "En quelle année le support situe-t-il ELIZA ?",
+        "page": 11,
+        "attendu": [
+          "1966"
+        ],
+        "prediction": "radical, comprendre pourquoi chaque approche a émergé en réaction aux limites de la précédente est essentiel pour saisir l'état de l'art actuel",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-11-1",
+        "question": "Qui a dirigé l’équipe qui a développé ELIZA ?",
+        "page": 11,
+        "attendu": [],
+        "prediction": "radical, comprendre pourquoi chaque approche a émergé en réaction aux limites de la précédente est essentiel pour saisir l'état de l'art actuel",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-67-0",
+        "question": "Pourquoi Word2Vec ignore-t-il la polysémie ?",
+        "page": 67,
+        "attendu": [
+          "Un seul vecteur par mot, quel que soit le contexte"
+        ],
+        "prediction": "100-300 dimensions",
+        "em": 0,
+        "f1": 0.0
+      },
+      {
+        "id": "TALN-67-1",
+        "question": "En quelle année a été mesurée pour la première fois cette limite de Word2Vec ?",
+        "page": 67,
+        "attendu": [],
+        "prediction": "100-300 dimensions",
+        "em": 0,
+        "f1": 0.0
+      }
+    ],
+    "probabilites_repondable": [
+      0.4970084398049556,
+      0.4970526468457,
+      0.4940057858849421,
+      0.49399340219591414,
+      0.5001236553607654,
+      0.49981584679913743,
+      0.49952714013362354,
+      0.4992076943127946,
+      0.4971501286658936,
+      0.4965499546573936,
+      0.5009333641632074,
+      0.5012047801302442,
+      0.4970658719953578,
+      0.4971679037037943,
+      0.4928795204684497,
+      0.4929607418332316
+    ]
+  }
+}

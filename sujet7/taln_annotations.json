@@ -1,0 +1,577 @@
+[
+  {
+    "id": "TALN-05-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "5",
+    "page": 5,
+    "split": "adaptation",
+    "context": "Qu'est-ce que le Traitement Automatique du Langage (TALN)? Définition : Le TALN (ou NLP, Natural Language Processing) est le domaine de l'IA qui vise à faire analyser, comprendre, générer ou traduire le langage humain par une machine. Intersection Disciplinaire Langage Humain vs Formel Objectif Majeur Discipline à la croisée de l'Informatique, Permettre aux machines de comprendre, Les langages naturels sont ambigus, de l'Intelligence Artificielle et de la interpréter, analyser et générer la langue vivants et implicites, contrairement aux Linguistique. humaine. langages de programmation. Applications concrètes Traduction automatique Agents conversationnels Moteurs de recherche DeepL, Google Traduction Chatbots, assistants vocaux Indexation & pertinence Résumé automatique Analyse de sentiments Correction orthographique Synthèse de",
+    "question": "Quel langage le TALN cherche-t-il à traiter ?",
+    "answers": [
+      {
+        "text": "langage humain",
+        "start": 203
+      }
+    ]
+  },
+  {
+    "id": "TALN-05-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "5",
+    "page": 5,
+    "split": "adaptation",
+    "context": "Qu'est-ce que le Traitement Automatique du Langage (TALN)? Définition : Le TALN (ou NLP, Natural Language Processing) est le domaine de l'IA qui vise à faire analyser, comprendre, générer ou traduire le langage humain par une machine. Intersection Disciplinaire Langage Humain vs Formel Objectif Majeur Discipline à la croisée de l'Informatique, Permettre aux machines de comprendre, Les langages naturels sont ambigus, de l'Intelligence Artificielle et de la interpréter, analyser et générer la langue vivants et implicites, contrairement aux Linguistique. humaine. langages de programmation. Applications concrètes Traduction automatique Agents conversationnels Moteurs de recherche DeepL, Google Traduction Chatbots, assistants vocaux Indexation & pertinence Résumé automatique Analyse de sentiments Correction orthographique Synthèse de",
+    "question": "Quand le sigle TALN a-t-il été employé pour la première fois ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-08-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "8",
+    "page": 8,
+    "split": "adaptation",
+    "context": "Les Niveaux d'Analyse Linguistique Le langage naturel s'analyse selon 6 niveaux hiérarchiques, du plus concret (le son) au plus abstrait (le contexte social). Chaque niveau introduit un type spécifique de complexité. 1. Phonétique / Phonologie : Sons de la parole et leur organisation fonctionnelle dans une langue. Exemple : En français, /p/ et /b/ distinguent « pain » de « bain » ce sont deux phonèmes différents. Piège : Les homophones « verre », « vert », « vers », « ver » se prononcent pareil mais s'écrivent et signifient différemment. Application : Reconnaissance vocale (Siri, Whisper), synthèse vocale. 2. Morphologie : Structure interne des mots (racines, préfixes, suffixes).. Exemple : « refaire » On peut le décomposer en 2 morphèmes : re- → préfixe qui signifie « à nouveau » + faire → racine (le verbe de base). Application :",
+    "question": "Combien de niveaux hiérarchiques sont présentés ?",
+    "answers": [
+      {
+        "text": "6",
+        "start": 70
+      }
+    ]
+  },
+  {
+    "id": "TALN-08-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "8",
+    "page": 8,
+    "split": "adaptation",
+    "context": "Les Niveaux d'Analyse Linguistique Le langage naturel s'analyse selon 6 niveaux hiérarchiques, du plus concret (le son) au plus abstrait (le contexte social). Chaque niveau introduit un type spécifique de complexité. 1. Phonétique / Phonologie : Sons de la parole et leur organisation fonctionnelle dans une langue. Exemple : En français, /p/ et /b/ distinguent « pain » de « bain » ce sont deux phonèmes différents. Piège : Les homophones « verre », « vert », « vers », « ver » se prononcent pareil mais s'écrivent et signifient différemment. Application : Reconnaissance vocale (Siri, Whisper), synthèse vocale. 2. Morphologie : Structure interne des mots (racines, préfixes, suffixes).. Exemple : « refaire » On peut le décomposer en 2 morphèmes : re- → préfixe qui signifie « à nouveau » + faire → racine (le verbe de base). Application :",
+    "question": "Quel chercheur a proposé cette hiérarchie ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-09-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "9",
+    "page": 9,
+    "split": "validation",
+    "context": "Les Niveaux d'Analyse Linguistique 3. Syntaxe : L'organisation des mots en phrases grammaticalement correctes. Exemple : « Le chien mord le chat » ≠ « Le chat mord le chien ». Même mots, même longueur, mais un sens complètement inversé selon l'ordre syntaxique. Application : POS tagging. POS Tagging (étiquetage grammatical) : Attribuer à chaque mot (token) d'une phrase sa catégorie grammaticale, nom, verbe, adjectif, déterminant, préposition, etc. Le chat noir dort sur le tapis DET NOM ADJ VERBE PREP DET NOM 4. Sémantique : sens littéral des mots et des phrases. Exemple : Polysémie (sens sans lien) : « avocat » = fruit ou métier juridique « feuille » = papier / arbre Application : désambiguïsation lexicale,",
+    "question": "Quelle analyse porte sur l'organisation des mots dans la phrase ?",
+    "answers": [
+      {
+        "text": "Syntaxe",
+        "start": 38
+      }
+    ]
+  },
+  {
+    "id": "TALN-09-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "9",
+    "page": 9,
+    "split": "validation",
+    "context": "Les Niveaux d'Analyse Linguistique 3. Syntaxe : L'organisation des mots en phrases grammaticalement correctes. Exemple : « Le chien mord le chat » ≠ « Le chat mord le chien ». Même mots, même longueur, mais un sens complètement inversé selon l'ordre syntaxique. Application : POS tagging. POS Tagging (étiquetage grammatical) : Attribuer à chaque mot (token) d'une phrase sa catégorie grammaticale, nom, verbe, adjectif, déterminant, préposition, etc. Le chat noir dort sur le tapis DET NOM ADJ VERBE PREP DET NOM 4. Sémantique : sens littéral des mots et des phrases. Exemple : Polysémie (sens sans lien) : « avocat » = fruit ou métier juridique « feuille » = papier / arbre Application : désambiguïsation lexicale,",
+    "question": "En quelle année la première grammaire du français a-t-elle été publiée ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-10-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "10",
+    "page": 10,
+    "split": "adaptation",
+    "context": "Les Niveaux d'Analyse Linguistique 5. Pragmatique : Sens en contexte d'énonciation, l'intention derrière les mots. Exemple : « Il fait froid ici » n'est (presque) jamais un simple constat météo, c'est souvent une requête indirecte : « Peux-tu fermer la fenêtre ? » Application : Détection d'ironie/sarcasme. 6. Discours : La cohérence au-delà de la phrase isolée (texte entier, dialogue). Application : Résumé automatique, dialogue multi-tours, RAG. Remarque : Ces niveaux ne sont pas traités isolément par les systèmes modernes, mais ce découpage reste la grille de lecture indispensable pour comprendre pourquoi chaque tâche de NLP est",
+    "question": "Quel niveau étudie l'intention derrière les mots ?",
+    "answers": [
+      {
+        "text": "Pragmatique",
+        "start": 38
+      }
+    ]
+  },
+  {
+    "id": "TALN-10-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "10",
+    "page": 10,
+    "split": "adaptation",
+    "context": "Les Niveaux d'Analyse Linguistique 5. Pragmatique : Sens en contexte d'énonciation, l'intention derrière les mots. Exemple : « Il fait froid ici » n'est (presque) jamais un simple constat météo, c'est souvent une requête indirecte : « Peux-tu fermer la fenêtre ? » Application : Détection d'ironie/sarcasme. 6. Discours : La cohérence au-delà de la phrase isolée (texte entier, dialogue). Application : Résumé automatique, dialogue multi-tours, RAG. Remarque : Ces niveaux ne sont pas traités isolément par les systèmes modernes, mais ce découpage reste la grille de lecture indispensable pour comprendre pourquoi chaque tâche de NLP est",
+    "question": "Combien de dialogues contient le corpus utilisé pour entraîner un système RAG ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-16-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "16",
+    "page": 16,
+    "split": "adaptation",
+    "context": "Tokenisation Définition: La tokenisation est le processus de découpage du texte en unités appelées tokens (mots, phrases, ou caractères). C'est la première étape fondamentale du traitement textuel. Word Tokenization Sentence Tokenization Découpage en mots Découpage en phrases \"Bonjour. Comment ça va?\" → [\"Bonjour\", \"Hello world\" → [\"Hello\", \"world\"] \"Comment ça va\"] Character Tokenization Découpage en caractères Subword Tokenization Découpage en sous-mots \"AI\" → [\"A\", \"I\"] \"unhappy\" → [\"un\",",
+    "question": "Comment s’appellent les unités obtenues en découpant un texte ?",
+    "answers": [
+      {
+        "text": "tokens",
+        "start": 99
+      }
+    ]
+  },
+  {
+    "id": "TALN-16-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "16",
+    "page": 16,
+    "split": "adaptation",
+    "context": "Tokenisation Définition: La tokenisation est le processus de découpage du texte en unités appelées tokens (mots, phrases, ou caractères). C'est la première étape fondamentale du traitement textuel. Word Tokenization Sentence Tokenization Découpage en mots Découpage en phrases \"Bonjour. Comment ça va?\" → [\"Bonjour\", \"Hello world\" → [\"Hello\", \"world\"] \"Comment ça va\"] Character Tokenization Découpage en caractères Subword Tokenization Découpage en sous-mots \"AI\" → [\"A\", \"I\"] \"unhappy\" → [\"un\",",
+    "question": "Quel pourcentage de tokens sont des sous-mots dans un corpus français ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-19-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "19",
+    "page": 19,
+    "split": "validation",
+    "context": "Codage par paires d'octets ( Byte Pair Encoding ‘BPE’)  Conçu initialement pour la compression de données (Gage, 1994) puis adapté au NLP (Sennrich et al., 2016). C'est un algorithme basé sur les fréquences de co-occurrence.  Une méthode de tokenisation adaptative qui fusionne de manière itérative les paires de caractères les plus fréquentes dans un texte.  Il s'agit de la tokenisation par défaut pour GPT-2, GPT-3 et la plupart des modèles linguistiques modernes de grande taille.  Le BPE est particulièrement efficace pour traiter les mots inconnus et les scripts divers sans pré- traitement spécifique à la",
+    "question": "Qui est cité pour l’usage initial du BPE dans la compression ?",
+    "answers": [
+      {
+        "text": "Gage",
+        "start": 108
+      }
+    ]
+  },
+  {
+    "id": "TALN-19-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "19",
+    "page": 19,
+    "split": "validation",
+    "context": "Codage par paires d'octets ( Byte Pair Encoding ‘BPE’)  Conçu initialement pour la compression de données (Gage, 1994) puis adapté au NLP (Sennrich et al., 2016). C'est un algorithme basé sur les fréquences de co-occurrence.  Une méthode de tokenisation adaptative qui fusionne de manière itérative les paires de caractères les plus fréquentes dans un texte.  Il s'agit de la tokenisation par défaut pour GPT-2, GPT-3 et la plupart des modèles linguistiques modernes de grande taille.  Le BPE est particulièrement efficace pour traiter les mots inconnus et les scripts divers sans pré- traitement spécifique à la",
+    "question": "Qui a publié le premier tokenizer BPE pour la darija ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-29-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "29",
+    "page": 29,
+    "split": "adaptation",
+    "context": "WordPiece  WordPiece : WordPiece est l’algorithme de tokénisation développé par Google pour prétraîner BERT. Il a depuis été réutilisé dans un grand nombre de modèles de transformers basés sur BERT tels que DistilBERT, MobileBERT, Funnel Transformers et MPNET.  Il est très similaire au BPE en termes d’entraînement mais la tokenisation réelle est effectuée différemment ⚠ Google n’a jamais mis en ligne son implémentation de l’algorithme d’entraînement du WordPiece. Ce qui suit est donc notre meilleure estimation basée sur la littérature publiée. Il se peut qu’elle ne soit pas exacte à 100",
+    "question": "Quelle entreprise a mis au point WordPiece pour BERT ?",
+    "answers": [
+      {
+        "text": "Google",
+        "start": 81
+      }
+    ]
+  },
+  {
+    "id": "TALN-29-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "29",
+    "page": 29,
+    "split": "adaptation",
+    "context": "WordPiece  WordPiece : WordPiece est l’algorithme de tokénisation développé par Google pour prétraîner BERT. Il a depuis été réutilisé dans un grand nombre de modèles de transformers basés sur BERT tels que DistilBERT, MobileBERT, Funnel Transformers et MPNET.  Il est très similaire au BPE en termes d’entraînement mais la tokenisation réelle est effectuée différemment ⚠ Google n’a jamais mis en ligne son implémentation de l’algorithme d’entraînement du WordPiece. Ce qui suit est donc notre meilleure estimation basée sur la littérature publiée. Il se peut qu’elle ne soit pas exacte à 100",
+    "question": "Quand Google a-t-il publié le code original d’entraînement de WordPiece ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-40-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "40",
+    "page": 40,
+    "split": "adaptation",
+    "context": "Suppression des Stop Words (mots vides) Les stop words sont des mots fréquents qui n'apportent généralement pas de sens significatif à l'analyse (articles, prépositions, pronoms). Leur suppression réduit le bruit et améliore les performances. Exemples de stop words Avantages & Limitations Français: ✓ Avantages: le, la, les, un, une, de, du, et, à, en, dans, pour, • Réduit la dimensionnalité avec, sur, par, que, qui, est, sont, ont, ce, cette, ces, • Améliore la vitesse de traitement mon, ma, mes... • Réduit le bruit dans l'analyse Anglais: ✗ Limitations: • Perte d'information contextuelle the, a, an, and, or, but, in, on, at, to, for, of, with, • Ex: \"to be or not to be\" → perd le sens by, from, as, is, was, are, were, be, been, have, has, • Peut nuire à l'analyse de sentiments had, do, does,",
+    "question": "À quelles catégories grammaticales appartiennent souvent les mots vides ?",
+    "answers": [
+      {
+        "text": "articles, prépositions, pronoms",
+        "start": 146
+      }
+    ]
+  },
+  {
+    "id": "TALN-40-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "40",
+    "page": 40,
+    "split": "adaptation",
+    "context": "Suppression des Stop Words (mots vides) Les stop words sont des mots fréquents qui n'apportent généralement pas de sens significatif à l'analyse (articles, prépositions, pronoms). Leur suppression réduit le bruit et améliore les performances. Exemples de stop words Avantages & Limitations Français: ✓ Avantages: le, la, les, un, une, de, du, et, à, en, dans, pour, • Réduit la dimensionnalité avec, sur, par, que, qui, est, sont, ont, ce, cette, ces, • Améliore la vitesse de traitement mon, ma, mes... • Réduit le bruit dans l'analyse Anglais: ✗ Limitations: • Perte d'information contextuelle the, a, an, and, or, but, in, on, at, to, for, of, with, • Ex: \"to be or not to be\" → perd le sens by, from, as, is, was, are, were, be, been, have, has, • Peut nuire à l'analyse de sentiments had, do, does,",
+    "question": "Combien de mots contient la liste française complète des mots vides ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-41-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "41",
+    "page": 41,
+    "split": "validation",
+    "context": "Normalisation : Stemming vs Lemmatisation Critère Stemming Lemmatisation Supprime les suffixes pour obtenir la Réduit les mots à leur forme canonique Définition racine (lemme) Méthode Règles heuristiques simples Dictionnaire + analyse morphologique Résultat Peut ne pas être un mot réel Toujours un mot du dictionnaire Vitesse Rapide ✓ Plus lent Précision Moins précis Plus précis ✓ Exemples - Stemming Exemples - Lemmatisation running → runn running → run ran → ran ran → run easily → easil easily → easy troubling → troubl troubling →",
+    "question": "Comment s'appelle la forme canonique obtenue par lemmatisation ?",
+    "answers": [
+      {
+        "text": "lemme",
+        "start": 169
+      }
+    ]
+  },
+  {
+    "id": "TALN-41-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "41",
+    "page": 41,
+    "split": "validation",
+    "context": "Normalisation : Stemming vs Lemmatisation Critère Stemming Lemmatisation Supprime les suffixes pour obtenir la Réduit les mots à leur forme canonique Définition racine (lemme) Méthode Règles heuristiques simples Dictionnaire + analyse morphologique Résultat Peut ne pas être un mot réel Toujours un mot du dictionnaire Vitesse Rapide ✓ Plus lent Précision Moins précis Plus précis ✓ Exemples - Stemming Exemples - Lemmatisation running → runn running → run ran → ran ran → run easily → easil easily → easy troubling → troubl troubling →",
+    "question": "Quel est le taux d’erreur du lemmatiseur français utilisé dans ce cours ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-43-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "43",
+    "page": 43,
+    "split": "adaptation",
+    "context": "Sac de mots - Bag of Words (BoW) La méthode Bag of Words (Sac de mots) est l'une des techniques les plus fondamentales en traitement automatique du langage naturel (NLP). Elle sert à convertir un texte en une représentation numérique (un vecteur) pour qu'il puisse être exploité par un algorithme d'apprentissage automatique.  Repérer les mots (tokens) présents dans les documents  Qui vont constituer le dictionnaire  Les mots deviennent des descripteurs (features, termes)  Les valeurs du tableau sont toujours positives ou nulles. Source : https://medium.com/@vamshiprakash001/  Les descripteurs (colonnes) sont exprimés dans les mêmes unités. Il n’y a pas de normalisation ou de standardisation des variables à",
+    "question": "Sous quelle forme numérique le sac de mots représente-t-il le texte ?",
+    "answers": [
+      {
+        "text": "un vecteur",
+        "start": 235
+      }
+    ]
+  },
+  {
+    "id": "TALN-43-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "43",
+    "page": 43,
+    "split": "adaptation",
+    "context": "Sac de mots - Bag of Words (BoW) La méthode Bag of Words (Sac de mots) est l'une des techniques les plus fondamentales en traitement automatique du langage naturel (NLP). Elle sert à convertir un texte en une représentation numérique (un vecteur) pour qu'il puisse être exploité par un algorithme d'apprentissage automatique.  Repérer les mots (tokens) présents dans les documents  Qui vont constituer le dictionnaire  Les mots deviennent des descripteurs (features, termes)  Les valeurs du tableau sont toujours positives ou nulles. Source : https://medium.com/@vamshiprakash001/  Les descripteurs (colonnes) sont exprimés dans les mêmes unités. Il n’y a pas de normalisation ou de standardisation des variables à",
+    "question": "Quelle quantité de mémoire est nécessaire pour vectoriser un million de documents ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-49-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "49",
+    "page": 49,
+    "split": "validation",
+    "context": "TF-IDF: Term Frequency - Inverse Document Frequency TF-IDF est une mesure statistique qui évalue l'importance d'un mot dans un document par rapport à une collection de documents (corpus). Elle combine la fréquence du terme dans le document avec sa rareté dans le corpus. TF (Term Frequency) Mesure la fréquence d'un terme dans un document count(t, d) : Nbr d'occurrences de t, |d| : Nbr total de mots dans d IDF (Inverse Document Frequency) Mesure la rareté d'un terme dans le corpus où N = nombre total de documents, df(t) = nombre de documents contenant le terme t 🎯 Intuition •TF capture l’importance locale (dans un document). •IDF capture l’importance globale (dans le corpus). •Le produit donne une importance",
+    "question": "Quel sigle désigne la mesure de rareté d’un terme dans le corpus ?",
+    "answers": [
+      {
+        "text": "IDF",
+        "start": 408
+      }
+    ]
+  },
+  {
+    "id": "TALN-49-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "49",
+    "page": 49,
+    "split": "validation",
+    "context": "TF-IDF: Term Frequency - Inverse Document Frequency TF-IDF est une mesure statistique qui évalue l'importance d'un mot dans un document par rapport à une collection de documents (corpus). Elle combine la fréquence du terme dans le document avec sa rareté dans le corpus. TF (Term Frequency) Mesure la fréquence d'un terme dans un document count(t, d) : Nbr d'occurrences de t, |d| : Nbr total de mots dans d IDF (Inverse Document Frequency) Mesure la rareté d'un terme dans le corpus où N = nombre total de documents, df(t) = nombre de documents contenant le terme t 🎯 Intuition •TF capture l’importance locale (dans un document). •IDF capture l’importance globale (dans le corpus). •Le produit donne une importance",
+    "question": "En quelle année le premier article sur la pondération TF-IDF est-il paru ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-55-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "55",
+    "page": 55,
+    "split": "validation",
+    "context": "Représentation vectorielle des mots (Word embedding) Hypothèse Distributionnelle : \"Un mot = son contexte\" \"On reconnaît un mot à travers les mots qui l’entourent.\" — J.R. Firth, 1957  Le principe fondamental qui stipule que la signification d'un mot découle directement de son contexte d'utilisation  Elle postule que des mots apparaissant dans des environnements textuels similaires ont des sens",
+    "question": "Qui est cité pour l’idée qu’un mot se reconnaît à son entourage ?",
+    "answers": [
+      {
+        "text": "J.R. Firth",
+        "start": 167
+      }
+    ]
+  },
+  {
+    "id": "TALN-55-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "55",
+    "page": 55,
+    "split": "validation",
+    "context": "Représentation vectorielle des mots (Word embedding) Hypothèse Distributionnelle : \"Un mot = son contexte\" \"On reconnaît un mot à travers les mots qui l’entourent.\" — J.R. Firth, 1957  Le principe fondamental qui stipule que la signification d'un mot découle directement de son contexte d'utilisation  Elle postule que des mots apparaissant dans des environnements textuels similaires ont des sens",
+    "question": "Quel jeu de données a servi à vérifier l’hypothèse distributionnelle ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-56-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "56",
+    "page": 56,
+    "split": "adaptation",
+    "context": "Représentation vectorielle des mots (Word embedding) Qu'est-ce que Word2Vec ? Word2Vec est une technique de représentation des mots en vecteurs numériques, développée par Tomas Mikolov et son équipe chez Google en 2013. Comment ça fonctionne ?  Plongement lexical (Word Embedding) : Chaque mot devient une suite de chiffres (un vecteur). Les mots au sens proche se retrouvent proches dans cet espace.  Calculs sur les mots : Les distances géométriques traduisent la sémantique. L'exemple célèbre montre qu'on peut calculer : vecteur(Roi) - vecteur(Homme) + vecteur(Femme) ≈",
+    "question": "En quelle année Word2Vec a-t-il été développé ?",
+    "answers": [
+      {
+        "text": "2013",
+        "start": 214
+      }
+    ]
+  },
+  {
+    "id": "TALN-56-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "56",
+    "page": 56,
+    "split": "adaptation",
+    "context": "Représentation vectorielle des mots (Word embedding) Qu'est-ce que Word2Vec ? Word2Vec est une technique de représentation des mots en vecteurs numériques, développée par Tomas Mikolov et son équipe chez Google en 2013. Comment ça fonctionne ?  Plongement lexical (Word Embedding) : Chaque mot devient une suite de chiffres (un vecteur). Les mots au sens proche se retrouvent proches dans cet espace.  Calculs sur les mots : Les distances géométriques traduisent la sémantique. L'exemple célèbre montre qu'on peut calculer : vecteur(Roi) - vecteur(Homme) + vecteur(Femme) ≈",
+    "question": "Combien de documents composaient le corpus d’entraînement original de Word2Vec ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-62-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "62",
+    "page": 62,
+    "split": "validation",
+    "context": "Représentation vectorielle des mots (Word embedding) Word2vec : Le modèle Skip-gram Le modèle skip-gram cherche à prédire les mots du contexte à partir d'un mot central. Par exemple prédire les quatre mots le, chat, la et souris à partir de attrape. (le chat attrape la souris)",
+    "question": "À partir de quel élément Skip-gram prédit-il les mots du contexte ?",
+    "answers": [
+      {
+        "text": "un mot central",
+        "start": 154
+      }
+    ]
+  },
+  {
+    "id": "TALN-62-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "62",
+    "page": 62,
+    "split": "validation",
+    "context": "Représentation vectorielle des mots (Word embedding) Word2vec : Le modèle Skip-gram Le modèle skip-gram cherche à prédire les mots du contexte à partir d'un mot central. Par exemple prédire les quatre mots le, chat, la et souris à partir de attrape. (le chat attrape la souris)",
+    "question": "Quel taux d’apprentissage a été utilisé pour entraîner Skip-gram ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-69-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "69",
+    "page": 69,
+    "split": "adaptation",
+    "context": "Représentation vectorielle des mots Embeddings statiques GloVe (Global Vectors) Méthode statique qui apprend les vecteurs en analysant les co-occurrences de mots à l'échelle d'une collection de textes entière. Contrairement à Word2Vec, elle utilise une matrice de co-occurrence globale pour capturer les relations sémantiques. Exemple de matrice mot-mot co-occurrences Corpus de 3 documents: I like enjoy deep learning NLP flying . 1. I like deep learning. 2. I like NLP. I 0 2 1 0 0 0 0 0 3. I enjoy flying. like 2 0 0 1 0 1 0 0 enjoy 1 0 0 0 0 0 1 0 deep 0 1 0 0 1 0 0 0 learning 0 0 0 1 0 0 0 1 NLP 0 1 0 0 0 0 0 1 flying 0 0 1 0 0 0 0 1 . 0 0 0 0 1 1 1",
+    "question": "Sur quel type de matrice repose GloVe ?",
+    "answers": [
+      {
+        "text": "matrice de co-occurrence globale",
+        "start": 253
+      }
+    ]
+  },
+  {
+    "id": "TALN-69-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "69",
+    "page": 69,
+    "split": "adaptation",
+    "context": "Représentation vectorielle des mots Embeddings statiques GloVe (Global Vectors) Méthode statique qui apprend les vecteurs en analysant les co-occurrences de mots à l'échelle d'une collection de textes entière. Contrairement à Word2Vec, elle utilise une matrice de co-occurrence globale pour capturer les relations sémantiques. Exemple de matrice mot-mot co-occurrences Corpus de 3 documents: I like enjoy deep learning NLP flying . 1. I like deep learning. 2. I like NLP. I 0 2 1 0 0 0 0 0 3. I enjoy flying. like 2 0 0 1 0 1 0 0 enjoy 1 0 0 0 0 0 1 0 deep 0 1 0 0 1 0 0 0 learning 0 0 0 1 0 0 0 1 NLP 0 1 0 0 0 0 0 1 flying 0 0 1 0 0 0 0 1 . 0 0 0 0 1 1 1",
+    "question": "Quelle édition du corpus Wikipédia a été utilisée pour fabriquer les vecteurs GloVe ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-70-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "70",
+    "page": 70,
+    "split": "test",
+    "context": "Représentation vectorielle des mots Embeddings statiques FastText  Concept : Représente un mot comme la somme des vecteurs de ses sous-mots (ou n-grammes de caractères), de longueur généralement 3 à 6 caractères. Exemple : Le mot \"where\" (avec n=3) est décomposé en <wh, whe, her, ere, re> et <where>.  Entraînement : similaire à celui de Word2Vec, mais le modèle prédit le mot cible en utilisant la somme des vecteurs des n-grammes de caractères qui le composent.  Avantages : meilleure gestion des mots hors vocabulaire et prise en compte des informations morphologiques.  Limite : Toujours un vecteur par mot : la polysémie reste non",
+    "question": "Quelle longueur ont généralement les sous-mots dans l’exemple FastText ?",
+    "answers": [
+      {
+        "text": "3 à 6 caractères",
+        "start": 196
+      }
+    ]
+  },
+  {
+    "id": "TALN-70-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "70",
+    "page": 70,
+    "split": "test",
+    "context": "Représentation vectorielle des mots Embeddings statiques FastText  Concept : Représente un mot comme la somme des vecteurs de ses sous-mots (ou n-grammes de caractères), de longueur généralement 3 à 6 caractères. Exemple : Le mot \"where\" (avec n=3) est décomposé en <wh, whe, her, ere, re> et <where>.  Entraînement : similaire à celui de Word2Vec, mais le modèle prédit le mot cible en utilisant la somme des vecteurs des n-grammes de caractères qui le composent.  Avantages : meilleure gestion des mots hors vocabulaire et prise en compte des informations morphologiques.  Limite : Toujours un vecteur par mot : la polysémie reste non",
+    "question": "Pourquoi FastText a-t-il été choisi pour analyser les commentaires en darija ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-72-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "72",
+    "page": 72,
+    "split": "test",
+    "context": "Représentation vectorielle des mots Embeddings contextuels ELMo  ELMo (Embeddings from Language Modeling) utilise un réseau LSTM bidirectionnel pour produire des embeddings contextuels par couche, pondérés selon la tâche. BERT  BERT est basé sur la partie Encodeur du Transformer, proposé dans le papier fondateur : \"Attention is All You Need\" Vaswani et al., Google, 2017 GPT  GPT utilise uniquement le Décodeur du Transformer, c'est l'opposé de BERT qui utilise l'Encodeur. C'est ce choix architectural qui détermine tout le",
+    "question": "Quelle partie du Transformer sert de base à BERT ?",
+    "answers": [
+      {
+        "text": "Encodeur",
+        "start": 258
+      }
+    ]
+  },
+  {
+    "id": "TALN-72-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "72",
+    "page": 72,
+    "split": "test",
+    "context": "Représentation vectorielle des mots Embeddings contextuels ELMo  ELMo (Embeddings from Language Modeling) utilise un réseau LSTM bidirectionnel pour produire des embeddings contextuels par couche, pondérés selon la tâche. BERT  BERT est basé sur la partie Encodeur du Transformer, proposé dans le papier fondateur : \"Attention is All You Need\" Vaswani et al., Google, 2017 GPT  GPT utilise uniquement le Décodeur du Transformer, c'est l'opposé de BERT qui utilise l'Encodeur. C'est ce choix architectural qui détermine tout le",
+    "question": "Combien de paramètres avait le premier modèle ELMo ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-74-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "74",
+    "page": 74,
+    "split": "test",
+    "context": "Modèles de langue Un modèle de langage est une IA entraînée sur de nombreux textes pour prédire le mot suivant le plus logique et ainsi comprendre et générer du texte humain.  L’un des meilleurs exemples serait la fonction de prédiction du mot suivant d’un clavier de smartphone  Cette tâche peut être traitée par un modèle linguistique. Un modèle linguistique peut prendre une liste de mots (disons deux mots) et tenter de prédire le mot qui les suit.  On peut penser que le modèle ressemble à cette boîte noire : The Mining",
+    "question": "Quel appareil illustre la prédiction du prochain mot ?",
+    "answers": [
+      {
+        "text": "smartphone",
+        "start": 269
+      }
+    ]
+  },
+  {
+    "id": "TALN-74-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "74",
+    "page": 74,
+    "split": "test",
+    "context": "Modèles de langue Un modèle de langage est une IA entraînée sur de nombreux textes pour prédire le mot suivant le plus logique et ainsi comprendre et générer du texte humain.  L’un des meilleurs exemples serait la fonction de prédiction du mot suivant d’un clavier de smartphone  Cette tâche peut être traitée par un modèle linguistique. Un modèle linguistique peut prendre une liste de mots (disons deux mots) et tenter de prédire le mot qui les suit.  On peut penser que le modèle ressemble à cette boîte noire : The Mining",
+    "question": "Quel modèle de langage précis est installé sur cet appareil ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-77-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "77",
+    "page": 77,
+    "split": "test",
+    "context": "Modèles de langue statistiques (N-grammes) Modèle N-gramme Un modèle de langue N-gramme est un outil statistique en traitement automatique des langues (TALN) qui prédit la probabilité du mot suivant en se basant uniquement sur les N-1 mots précédents  Hypothèse de Markov d'ordre n-1 : On suppose que le mot courant ne dépend que des n-1 mots précédents D'où le modèle N-gramme :  Chaque mot a été généré en ne considérant que les N-1 mots précédents  Formellement, on dit que ce modèle fait l’hypothèse que la propriété de Markov d’ordre N-1 est",
+    "question": "Quel nom porte l’hypothèse qui limite le calcul aux mots précédents ?",
+    "answers": [
+      {
+        "text": "Markov",
+        "start": 266
+      }
+    ]
+  },
+  {
+    "id": "TALN-77-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "77",
+    "page": 77,
+    "split": "test",
+    "context": "Modèles de langue statistiques (N-grammes) Modèle N-gramme Un modèle de langue N-gramme est un outil statistique en traitement automatique des langues (TALN) qui prédit la probabilité du mot suivant en se basant uniquement sur les N-1 mots précédents  Hypothèse de Markov d'ordre n-1 : On suppose que le mot courant ne dépend que des n-1 mots précédents D'où le modèle N-gramme :  Chaque mot a été généré en ne considérant que les N-1 mots précédents  Formellement, on dit que ce modèle fait l’hypothèse que la propriété de Markov d’ordre N-1 est",
+    "question": "Combien de phrases faut-il pour entraîner un modèle de trigrammes ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-81-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "81",
+    "page": 81,
+    "split": "test",
+    "context": "Modèles de langue statistiques (N-grammes) Evaluation de performance : La Perplexité (Perplexity) La perplexité est l'exponentielle de l'entropie croisée moyenne sur un corpus de test de N mots. Elle mesure l'incertitude du modèle (plus elle est faible, meilleur est le modèle). En passant au domaine logarithmique (plus stable numériquement) : La probabilité d’un corpus est obtenue en faisant le produit des probabilités de chaque phrase du",
+    "question": "Quelle mesure indique l’incertitude d’un modèle de langue ?",
+    "answers": [
+      {
+        "text": "Perplexité",
+        "start": 74
+      }
+    ]
+  },
+  {
+    "id": "TALN-81-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "81",
+    "page": 81,
+    "split": "test",
+    "context": "Modèles de langue statistiques (N-grammes) Evaluation de performance : La Perplexité (Perplexity) La perplexité est l'exponentielle de l'entropie croisée moyenne sur un corpus de test de N mots. Elle mesure l'incertitude du modèle (plus elle est faible, meilleur est le modèle). En passant au domaine logarithmique (plus stable numériquement) : La probabilité d’un corpus est obtenue en faisant le produit des probabilités de chaque phrase du",
+    "question": "Quelle perplexité obtient un trigramme sur le corpus du professeur ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-82-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "82",
+    "page": 82,
+    "split": "test",
+    "context": "Modèles de langue statistiques (N-grammes) Le Problème de la Rareté des Données et le Lissage (Smoothing) Si une séquence N-gramme n'apparaît jamais dans le corpus d'entraînement 1. 2. La probabilité totale d'une phrase contenant cette séquence devient 0. 3. La perplexité tend vers Solutions: 1. Lissage de Laplace (Add-1) : On ajoute 1 à chaque comptage. Soit la taille du vocabulaire : 1. Lissage Add-k (Lissages Additifs) : On ajoute un paramètre ajusté par validation croisée",
+    "question": "Combien ajoute-t-on à chaque comptage dans le lissage de Laplace ?",
+    "answers": [
+      {
+        "text": "1",
+        "start": 336
+      }
+    ]
+  },
+  {
+    "id": "TALN-82-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "82",
+    "page": 82,
+    "split": "test",
+    "context": "Modèles de langue statistiques (N-grammes) Le Problème de la Rareté des Données et le Lissage (Smoothing) Si une séquence N-gramme n'apparaît jamais dans le corpus d'entraînement 1. 2. La probabilité totale d'une phrase contenant cette séquence devient 0. 3. La perplexité tend vers Solutions: 1. Lissage de Laplace (Add-1) : On ajoute 1 à chaque comptage. Soit la taille du vocabulaire : 1. Lissage Add-k (Lissages Additifs) : On ajoute un paramètre ajusté par validation croisée",
+    "question": "Quel coefficient optimal a été trouvé pour le lissage Add-k ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-11-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "11",
+    "page": 11,
+    "split": "test",
+    "context": "Histoire et évolution du TALN L'histoire du TALN se découpe en 4 grandes ères, chacune marquée par un changement de paradigme radical, comprendre pourquoi chaque approche a émergé en réaction aux limites de la précédente est essentiel pour saisir l'état de l'art actuel. L'ère Symbolique La révolution du Deep Learning et des Embeddings L'idée : écrire des règles linguistiques explicites, à la main, L'idée : représenter chaque mot par un vecteur numérique dense appris pour que la machine « comprenne » le langage approche automatiquement, qui capture sa signification par sa proximité avec dite symbolique. d'autres mots. • Plongements de mots (Word2Vec, GloVe). • Test de Turing, ELIZA (1966). • Réseaux récurrents (RNN, LSTM, GRU). • Dictionnaires explicites • Traduction Seq2Seq. 1950 – 1980 1990 – 2000 2010 – 2017 2017 – aujourd'hui L'ère",
+    "question": "En quelle année le support situe-t-il ELIZA ?",
+    "answers": [
+      {
+        "text": "1966",
+        "start": 691
+      }
+    ]
+  },
+  {
+    "id": "TALN-11-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "11",
+    "page": 11,
+    "split": "test",
+    "context": "Histoire et évolution du TALN L'histoire du TALN se découpe en 4 grandes ères, chacune marquée par un changement de paradigme radical, comprendre pourquoi chaque approche a émergé en réaction aux limites de la précédente est essentiel pour saisir l'état de l'art actuel. L'ère Symbolique La révolution du Deep Learning et des Embeddings L'idée : écrire des règles linguistiques explicites, à la main, L'idée : représenter chaque mot par un vecteur numérique dense appris pour que la machine « comprenne » le langage approche automatiquement, qui capture sa signification par sa proximité avec dite symbolique. d'autres mots. • Plongements de mots (Word2Vec, GloVe). • Test de Turing, ELIZA (1966). • Réseaux récurrents (RNN, LSTM, GRU). • Dictionnaires explicites • Traduction Seq2Seq. 1950 – 1980 1990 – 2000 2010 – 2017 2017 – aujourd'hui L'ère",
+    "question": "Qui a dirigé l’équipe qui a développé ELIZA ?",
+    "answers": []
+  },
+  {
+    "id": "TALN-67-0",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "67",
+    "page": 67,
+    "split": "test",
+    "context": "Représentation vectorielle des mots Word2vec : atouts et limites Avantages  Représentation dense (100-300 dimensions), contrairement au BoW et TF-IDF, qui sont creux et de grande dimension  Capture la sémantique : les mots proches par le sens sont proches dans l'espace Limites × Un seul vecteur par mot, quel que soit le contexte : la polysémie est ignorée • « La souris mange du fromage » vs « Déplace la souris sur l'écran » → le mot «souris » représenté par un vecteur unique dans les deux contextes différents • Le vecteur est une moyenne de tous les sens du mot Le sens d'un mot dépend de son contexte, or Word2vec lui donne une représentation statique. Peut-on générer un vecteur différent à chaque occurrence, en fonction de la phrase ? Embeddings contextuels : ELMo, puis BERT et les",
+    "question": "Pourquoi Word2Vec ignore-t-il la polysémie ?",
+    "answers": [
+      {
+        "text": "Un seul vecteur par mot, quel que soit le contexte",
+        "start": 282
+      }
+    ]
+  },
+  {
+    "id": "TALN-67-1",
+    "source": "Cours TALN — Idriss Barbara",
+    "group": "67",
+    "page": 67,
+    "split": "test",
+    "context": "Représentation vectorielle des mots Word2vec : atouts et limites Avantages  Représentation dense (100-300 dimensions), contrairement au BoW et TF-IDF, qui sont creux et de grande dimension  Capture la sémantique : les mots proches par le sens sont proches dans l'espace Limites × Un seul vecteur par mot, quel que soit le contexte : la polysémie est ignorée • « La souris mange du fromage » vs « Déplace la souris sur l'écran » → le mot «souris » représenté par un vecteur unique dans les deux contextes différents • Le vecteur est une moyenne de tous les sens du mot Le sens d'un mot dépend de son contexte, or Word2vec lui donne une représentation statique. Peut-on générer un vecteur différent à chaque occurrence, en fonction de la phrase ? Embeddings contextuels : ELMo, puis BERT et les",
+    "question": "En quelle année a été mesurée pour la première fois cette limite de Word2Vec ?",
+    "answers": []
+  }
+]
